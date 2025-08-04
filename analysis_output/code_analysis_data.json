@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "name": "a2a_playground",
+    "path": "/Users/blaze/kdi/a2a_playground",
+    "total_files": 0,
+    "total_lines": 0,
+    "languages": []
+  },
+  "structure": {
+    "root_path": "/Users/blaze/kdi/a2a_playground",
+    "total_files": 0,
+    "total_lines": 0,
+    "languages": [],
+    "files": [],
+    "dependencies": {
+      "python": [],
+      "node": [],
+      "java": [],
+      "other": []
+    }
+  },
+  "detailed_analysis": {
+    "file_types": {},
+    "largest_files": [],
+    "most_complex_files": [],
+    "code_quality": {}
+  },
+  "dependencies": {
+    "python": [],
+    "node": [],
+    "java": [],
+    "other": []
+  },
+  "architecture": {
+    "patterns": [],
+    "layers": [],
+    "frameworks": []
+  },
+  "recommendations": []
+}
